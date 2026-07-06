@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Shadan Alam
-**A passionate DevOps Engineer from India**
+**A passionate DevOps Traniee from India**
 
 Email Me 👉 ✉️ **shadabalam3506@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
